@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Non-overlap', 'overlap']
+
+roboflow:
+  workspace: naresuan-university-1yqlq
+  project: technique-for-detecting-acid-fast-bacilli
+  version: 15
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/naresuan-university-1yqlq/technique-for-detecting-acid-fast-bacilli/dataset/15
